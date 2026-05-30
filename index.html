@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<link rel="stylesheet"
+href="style.css">
+
+
+<style>
+
+body{
+
+margin:0;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+height:100vh;
+
+background:
+linear-gradient(
+to bottom,
+#e9dccd,
+#f5ece3
+);
+
+font-family:Georgia;
+
+text-align:center;
+
+}
+
+
+/* typing animation */
+
+.line{
+
+overflow:hidden;
+
+white-space:nowrap;
+
+margin:auto;
+
+width:0;
+
+font-size:24px;
+
+color:#6b3f2d;
+
+animation:
+typing 3s steps(30,end)
+forwards;
+
+}
+
+
+
+.line2{
+
+animation-delay:
+3s;
+
+}
+
+
+.line3{
+
+animation-delay:
+6s;
+
+}
+
+
+
+@keyframes typing{
+
+from{
+
+width:0;
+
+}
+
+to{
+
+width:100%;
+
+}
+
+}
+
+
+
+/* envelope */
+
+.envelope{
+
+font-size:90px;
+
+margin-top:40px;
+
+animation:
+move 2s infinite;
+
+cursor:pointer;
+
+}
+
+
+
+@keyframes move{
+
+50%{
+
+transform:
+translateY(-10px);
+
+}
+
+}
+
+
+
+</style>
+
+
+
+</head>
+
+
+
+<body>
+
+
+
+<div>
+
+
+<h1>
+
+Sakthi 
+
+</h1>
+
+
+
+<p class="line">
+
+For the one who loves
+
+</p>
+
+
+<p class="line line2">
+
+little things
+
+</p>
+
+
+
+<p class="line line3">
+
+A small surprise
+
+waits for you 🤍
+
+</p>
+
+
+
+
+<a href="page2.html">
+
+
+<div class="envelope">
+
+💌
+
+</div>
+
+
+</a>
+
+
+
+<p>
+
+Tap to open
+
+</p>
+
+
+
+</div>
+
+
+
+</body>
+
+</html>
